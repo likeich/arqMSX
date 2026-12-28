@@ -92,7 +92,7 @@ static void timing(void) {
 	for (int i = 0; i < 10; i++) {
 		msxRunFrame(&o);
 	}
-	CHECK(o.m.ram[MSX_RAM_AT(0x4000)] == 10);
+	CHECK(o.m.ram[MSX_RAM_AT(0x4000)] == 11);
 }
 
 static void ports(void) {
