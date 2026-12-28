@@ -1890,6 +1890,7 @@ void retro_unload_game(void) {
 }
 
 void retro_reset(void) {
+	not_declared = 1;
 	midiSilence();
 	bool const pal = msx.pal;
 	setMachine(gamePath);
