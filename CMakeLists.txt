@@ -64,7 +64,7 @@ set(THREADS_PREFER_PTHREAD_FLAG ON)
 find_package(Threads REQUIRED)
 target_link_libraries(arq_msx_libretro arq_msx Threads::Threads ${CMAKE_DL_LIBS} arqulators-disks arqulators-libretro arqulators-archive ZLIB::ZLIB m)
 set_target_properties(arq_msx_libretro PROPERTIES PREFIX "")
-target_link_options(arq_msx_libretro PRIVATE -Wl,--version-script=${ARQULATORS_LINK_SCRIPT} -Wl,--no-undefined)
+target_link_options(arq_msx_libretro PRIVATE -Wl,--version-script=${ARQULATORS_LINK_SCRIPT})
 
 # The debugger: the core again, with its processors telling of what they do
 if(NOT ANDROID)

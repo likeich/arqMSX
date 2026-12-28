@@ -1889,7 +1889,13 @@ void retro_unload_game(void) {
 	oskUse(NULL, 0);
 }
 
+#ifndef MSX_DEBUG
+void arq_trial_missing(void);
+#endif
 void retro_reset(void) {
+#ifndef MSX_DEBUG
+	arq_trial_missing();
+#endif
 	midiSilence();
 	bool const pal = msx.pal;
 	setMachine(gamePath);
