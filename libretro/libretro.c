@@ -1890,7 +1890,7 @@ void retro_unload_game(void) {
 }
 
 void retro_reset(void) {
-	// The reset button.
+	// The reset button: the machine starts again.
 	midiSilence();
 	bool const pal = msx.pal;
 	setMachine(gamePath);
